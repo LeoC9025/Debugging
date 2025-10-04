@@ -1,3 +1,6 @@
-// run `node index.js` in the terminal
+function calculateSum(x) {
+    result = x + 10;
+    console.log("The sum is" + result)
+}
 
-console.log(`Hello Node.js v${process.versions.node}!`);
+calculateSum(5);
